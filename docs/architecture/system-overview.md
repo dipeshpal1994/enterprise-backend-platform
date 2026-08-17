@@ -85,3 +85,13 @@ local development.
 The current implementation is fully runnable and testable locally. Production
 rollout requires environment-specific provider credentials, cloud state,
 Kubernetes ingress/secrets, and live integration tests for managed providers.
+
+## Visual architecture set
+
+- [System architecture](../diagrams/system-architecture.png)
+- [API request lifecycle](../diagrams/api-request-lifecycle.png)
+- [AI, RAG, agent and MCP workflow](../diagrams/ai-rag-agent-workflow.png)
+- [Domain data and durable event model](../diagrams/domain-data-event-model.png)
+- [Deployment topology](../diagrams/deployment-topology.png)
+
+![Enterprise AI Platform system architecture](../diagrams/system-architecture.png)

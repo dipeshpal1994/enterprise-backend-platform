@@ -193,3 +193,27 @@ Production rollout still requires environment-specific decisions:
 ## License
 
 MIT License. See `LICENSE`.
+
+## Design diagrams
+
+The following high-resolution PNG diagrams reflect the implemented application, provider boundaries, domain model, local runtime, and documented production foundations.
+
+### Complete system architecture
+
+![Enterprise AI Platform system architecture](docs/diagrams/system-architecture.png)
+
+### Authenticated API request lifecycle
+
+![Enterprise AI Platform API request lifecycle](docs/diagrams/api-request-lifecycle.png)
+
+### RAG, agent, graph and MCP workflow
+
+![Enterprise AI Platform AI RAG agent workflow](docs/diagrams/ai-rag-agent-workflow.png)
+
+### Domain data and durable event model
+
+![Enterprise AI Platform domain data and event model](docs/diagrams/domain-data-event-model.png)
+
+### Local, Kubernetes and AWS deployment topology
+
+![Enterprise AI Platform deployment topology](docs/diagrams/deployment-topology.png)
